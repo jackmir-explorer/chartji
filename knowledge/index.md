@@ -121,6 +121,7 @@ RedFlag 패널에는 절대 inject 하지 않는다.
 - ozempic.md — 오젬픽(Semaglutide 1mg) 한국 급여 기준 3조건 [CLINICAL — 조건부]
 - pilocarpine.md — 살라겐/필로겐 용량(TID/QID/BID)·급여기준 [REGULATORY]
 - mucomyst.md — NAC 가글 처방법·BMS/구강건조증/LPR 근거 [TIPS/CLINICAL/INSIGHTS]
+- antiviral-flu-immunocompromised.md — oseltamivir·peramivir 선택·용량·신기능 감량 / 면역저하 환자 인플루엔자 치료 프로토콜 (CrCl 31 cutoff, 고위험 600mg) [CLINICAL]
 - glp1-selection-strategy.md — GLP-1 비만약 선택 전략: 위고비 vs 마운자로 10기준·Dose Escalation·반응예측·Interval Tx·SMI·전당뇨 + Tirzepatide 중단 전환 전략(PMID:41962807) + NEJM 2026 종합 리뷰(PMID:41931049) + AUD 입원↓(PMID:39535805) [TIPS/INSIGHTS/CLINICAL]
 - sglt2-inhibitors.md — SGLT-2 억제제 계열: 적응증(당뇨/HFrEF·HFpEF/CKD) + **비뇨생식기 감염 위험** 처방 전 환자교육 [CLINICAL]
 - vitamin-d.md — 비타민D: Endocrine Society 2025 가이드라인 (75세↑·임신부·흡수불량 권고, 일반 광범위 보충 미권고) [REGULATORY] — topic

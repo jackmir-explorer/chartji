@@ -9990,3 +9990,39 @@ KNOWLEDGE_BUNDLE["colon-ischemia-mesenteric-ischemia"] = _colon_mesenteric_ische
 KNOWLEDGE_BUNDLE["허혈성 대장염"] = _colon_mesenteric_ischemia_v2;
 KNOWLEDGE_BUNDLE["급성 장간막 허혈"] = _colon_mesenteric_ischemia_v2;
 KNOWLEDGE_BUNDLE["mesenteric-ischemia"] = _colon_mesenteric_ischemia_v2;
+
+/* 항바이러스제 (독감) — 면역저하 환자 프로토콜
+   oseltamivir·peramivir 선택·용량·신기능 감량. T-DXd 병용 무상호작용 확인.
+   Audit 2026-12-01: CrCl cutoff 31 확정; peramivir 일수 한/일 라벨 차이 주석.
+   primarySources: Tamiflu PI 2024, IDSA CID 2019, AST ID-COP PMID:30817023 */
+var _antiviral_flu_immuno_v2 = {
+  kind: "drug",
+  keywords: ["항바이러스제","oseltamivir","peramivir","타미플루","페라미플루","면역저하자","항암환자 독감","influenza immunocompromised","오셀타미비르"],
+  primarySources: [
+    "Genentech. Tamiflu (oseltamivir) PI. 2024.",
+    "Harper SA et al. IDSA Influenza Guidelines. CID 2019;68(6):e1-e47.",
+    "AST ID-COP. Influenza in SOT Recipients. Transplantation 2019;103(5):900-918. PMID:30817023"
+  ],
+  sections: {
+    "protocol": {
+      content: "### Oseltamivir (1순위)\n| CrCl | 치료 | 예방 |\n|------|------|------|\n| ≥60 | 75mg bid ×5일 | 75mg qd |\n| **31**–60 | 30mg bid ×5일 | 30mg qd |\n| 10–30 | 30mg qd ×5일 | 30mg qd 격일 |\n⚠ cutoff CrCl **31** (FDA/CDC label).\n면역저하자: 증상 지속 시 5일 후 연장 (IDSA 2018 / AST ID-COP 2019 — 후자 10일 명시).\n\n### Peramivir IV (경구 불가·순응도 우려)\n- 일반: 300mg ≥15분 IV 1회\n- 고위험군 (면역저하 포함): **600mg** qd ×2일, 최대 4일\n⚠ 2일/4일 일수는 일본 PMDA 라벨 기준 명확; 한국 허가는 반복 허용하나 일수 명시 덜 명확.\n\n신기능 감량 (고위험군, FDA 확인값):\n| CrCl | 용량 |\n|------|------|\n| 30–50 | 200mg |\n| 10–30 | 100mg |\n⚠ 일반 성인 감량표(100mg/50mg)는 한국 라벨 미확인.",
+      sources: [
+        "Tamiflu PI 2024",
+        "IDSA CID 2019",
+        "AST ID-COP PMID:30817023",
+        "Korean MFDS peramivir label (health.kr)"
+      ]
+    },
+    "notes": {
+      content: "T-DXd(Enhertu) 병용: DXd CYP3A4 대사, oseltamivir·peramivir CYP 비관여 → 상호작용 없음.\n실제 위험: 독감 탈수 → AKI → 신기능 저하 → 용량 재조정. 투여 전 Cr/eGFR 확인.\nRT 중 병용: 항바이러스제-방사선 상호작용 없음.\n경구 가능 → oseltamivir 1순위 (근거 더 풍부).",
+      sources: ["[INSIGHTS — by 미르]"]
+    }
+  },
+  uiHooks: {"guide": ["*"]}
+};
+KNOWLEDGE_BUNDLE["antiviral-flu-immunocompromised"] = _antiviral_flu_immuno_v2;
+KNOWLEDGE_BUNDLE["oseltamivir"] = _antiviral_flu_immuno_v2;
+KNOWLEDGE_BUNDLE["peramivir"] = _antiviral_flu_immuno_v2;
+KNOWLEDGE_BUNDLE["타미플루"] = _antiviral_flu_immuno_v2;
+KNOWLEDGE_BUNDLE["페라미플루"] = _antiviral_flu_immuno_v2;
+KNOWLEDGE_BUNDLE["면역저하자 독감"] = _antiviral_flu_immuno_v2;

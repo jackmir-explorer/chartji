@@ -90,6 +90,7 @@ JSON만 반환 (다른 텍스트 절대 금지):
   diabetes-dyslipidemia (당뇨 이상지질혈증/Non-HDL·ApoB 표적/스타틴+ezetimibe+PCSK9 단계 — 당뇨 + 지질 잔류 위험 맥락)
   MASH (MASLD/NAFLD/NASH/지방간염/FIB-4/GLP-1로 MASH 해소·체중감량 — 지방간염 동반 비만·당뇨 맥락)
   covid-outpatient-antivirals (COVID-19 외래 항바이러스/molnupiravir/Paxlovid/simnotrelvir/Long COVID 예방 맥락)
+  antiviral-flu-immunocompromised (독감 항바이러스제/타미플루/페라미플루/면역저하자/항암환자/오셀타미비르 용량/신기능 감량 — 면역저하 환자 인플루엔자 치료 맥락)
   obesity-pharmacotherapy-grade (비만 약물치료 GRADE 권고/TOS·OMA·OAC 강력 권고/HFpEF·OSA·MASH·OA 동반 GLP-1 우선 — 약물 선택 가이드 맥락)
   ibs (과민성 대장 증후군/IBS-C·D·M 아형/Rome IV/저FODMAP/linaclotide·loperamide·rifaximin 관련)
   functional-dyspepsia (기능성 소화불량/명치 통증·식후 포만/PPI 1차 + 저용량 TCA 신경조절제/PDS·EPS 아형 관련)
