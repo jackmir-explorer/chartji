@@ -10026,3 +10026,35 @@ KNOWLEDGE_BUNDLE["peramivir"] = _antiviral_flu_immuno_v2;
 KNOWLEDGE_BUNDLE["타미플루"] = _antiviral_flu_immuno_v2;
 KNOWLEDGE_BUNDLE["페라미플루"] = _antiviral_flu_immuno_v2;
 KNOWLEDGE_BUNDLE["면역저하자 독감"] = _antiviral_flu_immuno_v2;
+
+/* 열성경련 (Febrile Seizure) — 단순/복잡 분류·LP 적응증·재발률
+   Audit 2026-12-16: "며칠 후 발생"은 AAP complex 기준 아님, CNS 감염 의심 적신호로 프레이밍.
+   primarySources: AAP Pediatrics 2011 PMID:21245104 */
+var _febrile_seizure_v2 = {
+  kind: "disease",
+  keywords: ["열성경련","febrile seizure","열경기","단순 열성경련","복잡 열성경련","GTC","소아 경련","febrile convulsion"],
+  primarySources: [
+    "AAP Subcommittee on Febrile Seizures. Pediatrics 2011;127(2):389-394. PMID:21245104",
+    "AAP Steering Committee. Pediatrics 2011;127(2):382-388. PMID:21220394"
+  ],
+  sections: {
+    "classification": {
+      content: "**단순 FS (전형적) — 셋 모두:**\n- <15분 / 전신(GTC) / 1회/질병\n\n**복잡 FS — 하나라도:**\n- ≥15분 OR 국소(focal) OR 24h 내 재발\n\n[INSIGHTS — by 미르] 열나는 첫날(체온 상승 시) 발생 + GTC + 15분 이내 → 단순 FS 전형적.",
+      sources: ["AAP Pediatrics 2011 PMID:21245104"]
+    },
+    "triage": {
+      content: "⚠ 적신호:\n- 국소 발작 → complex FS, 추가 평가\n- 열 며칠 후 발생 → CNS 감염(뇌염·뇌막염) 의심 → LP 고려 (AAP complex 기준 아님)\n- 적신호 복합 → 간질 위험↑, 소아과/신경과 의뢰\n\nLP 고려: 12개월 미만 / 접종력 불완전 / 뇌막 자극 징후 / 열 며칠 후 경련.\n단순 FS + 활기 있음: 루틴 LP·EEG·뇌영상 불필요 (AAP 2011).",
+      sources: ["AAP Pediatrics 2011 PMID:21245104"]
+    },
+    "notes": {
+      content: "재발률: ~30–35% (18개월 미만·낮은 발열 역치·가족력에서 ↑).\n장기 간질 위험: 단순 FS ~1–2%(일반 인구 수준); complex FS 더 높음.\n[INSIGHTS — by 미르] 전형적이면 부모 불안 완화: '15분 안에 스스로 끝나고 뇌 손상 없다' 설명이 핵심.",
+      sources: ["[INSIGHTS — by 미르]", "AAFP AFP 2019"]
+    }
+  },
+  uiHooks: null
+};
+KNOWLEDGE_BUNDLE["열성경련"] = _febrile_seizure_v2;
+KNOWLEDGE_BUNDLE["febrile seizure"] = _febrile_seizure_v2;
+KNOWLEDGE_BUNDLE["열경기"] = _febrile_seizure_v2;
+KNOWLEDGE_BUNDLE["단순 열성경련"] = _febrile_seizure_v2;
+KNOWLEDGE_BUNDLE["복잡 열성경련"] = _febrile_seizure_v2;
