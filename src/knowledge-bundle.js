@@ -6096,7 +6096,7 @@ var _aud_v2 = {
       sources: []
     },
     exam: {
-      content: "### 스크리닝 도구\n- **AUDIT-K** (10문항) — 외래 1st line\n- **CAGE** (4문항, 민감도 낮음)\n- **SBIRT** 프레임워크: Screening → Brief Intervention → Referral to Treatment\n\n### 초기 평가\n- DSM-5 AUD 11항목 체크 (tolerance, withdrawal, 통제 상실, 사회적 문제, craving 등)\n- 음주 패턴: 주당 표준잔 수, 폭음 빈도, 마지막 음주\n- 동반질환: 우울·불안·수면장애·자살사고\n- 간기능 (ALT, AST, GGT, ALP, bilirubin, albumin, PT/INR)\n- 신기능 (acamprosate 용량 결정)\n- CBC (MCV, thrombocytopenia)\n\n### 음주량 정의 (NIAAA / SAMHSA / WHO)\n**표준 음주 1잔**: 미국 NIAAA 14g 순알코올 / WHO 10g / 한국 임상 통용: **소주 50mL ≈ 7~8g** (소주 1잔)\n\n**Low-risk drinking 한도** (NIAAA)\n- 남 ≤4잔/일·≤14잔/주, 여 ≤3잔/일·≤7잔/주\n- 2020 미국 식이지침 moderate: 남 ≤2잔/일, 여 ≤1잔/일\n\n**폭음 (binge — NIAAA)**: 남 5잔 / 2시간, 여 4잔 / 2시간\n\n**과음 (heavy use — SAMHSA)**: binge episodes ≥5일 / 30일",
+      content: "### 스크리닝 도구\n- **AUDIT-K** (10문항) — 외래 1st line\n- **CAGE** (4문항, 민감도 낮음)\n- **SBIRT** 프레임워크: Screening → Brief Intervention → Referral to Treatment\n\n### 초기 평가\n- DSM-5 AUD 11항목 체크 (tolerance, withdrawal, 통제 상실, 사회적 문제, craving 등)\n- 음주 패턴: 주당 표준잔 수, 폭음 빈도, 마지막 음주\n- 동반질환: 우울·불안·수면장애·자살사고\n- 간기능 (ALT, AST, GGT, ALP, bilirubin, albumin, PT/INR)\n- 신기능 (acamprosate 용량 결정)\n- CBC (MCV, thrombocytopenia)\n\n### 음주량 정의 (NIAAA / SAMHSA / WHO)\n**표준 음주 1잔**: 미국 NIAAA 14g 순알코올 / WHO 10g / 한국 임상 통용: **소주 50mL ≈ 7~8g** (소주 1잔)\n\n**Low-risk drinking 한도** (NIAAA)\n- 남 ≤4잔/일·≤14잔/주, 여 ≤3잔/일·≤7잔/주\n- 2020 미국 식이지침 moderate: 남 ≤2잔/일, 여 ≤1잔/일\n\n**폭음 (binge — NIAAA)**: 남 5잔 / 2시간, 여 4잔 / 2시간\n\n**과음 (heavy use — SAMHSA)**: binge episodes ≥5일 / 30일\n\n**고위험 음주 (한국 질병관리청 기준)** [REGULATORY]\n최근 1년 동안 한 번의 술자리에서:\n- **남**: 7잔 이상 (또는 맥주 5캔), **주 2회 이상**\n- **여**: 5잔 이상 (또는 맥주 3캔), **주 2회 이상**",
       sources: []
     },
     protocol: {

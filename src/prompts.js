@@ -92,6 +92,7 @@ JSON만 반환 (다른 텍스트 절대 금지):
   covid-outpatient-antivirals (COVID-19 외래 항바이러스/molnupiravir/Paxlovid/simnotrelvir/Long COVID 예방 맥락)
   antiviral-flu-immunocompromised (독감 항바이러스제/타미플루/페라미플루/면역저하자/항암환자/오셀타미비르 용량/신기능 감량 — 면역저하 환자 인플루엔자 치료 맥락)
   febrile-seizure (열성경련/열경기/소아 경련/단순·복잡 열성경련/GTC/focal/15분/뇌염 의심 — 소아 발열 경련 감별 맥락)
+  alcohol-use-disorder (알코올사용장애/AUD/알코올중독/음주/AUDIT/날트렉손/아캄프로세이트/고위험 음주/질병관리청 음주 기준 — 음주 문제·AUD 치료·음주량 상담 맥락)
   obesity-pharmacotherapy-grade (비만 약물치료 GRADE 권고/TOS·OMA·OAC 강력 권고/HFpEF·OSA·MASH·OA 동반 GLP-1 우선 — 약물 선택 가이드 맥락)
   ibs (과민성 대장 증후군/IBS-C·D·M 아형/Rome IV/저FODMAP/linaclotide·loperamide·rifaximin 관련)
   functional-dyspepsia (기능성 소화불량/명치 통증·식후 포만/PPI 1차 + 저용량 TCA 신경조절제/PDS·EPS 아형 관련)
