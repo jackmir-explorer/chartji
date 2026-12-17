@@ -10058,3 +10058,22 @@ KNOWLEDGE_BUNDLE["febrile seizure"] = _febrile_seizure_v2;
 KNOWLEDGE_BUNDLE["열경기"] = _febrile_seizure_v2;
 KNOWLEDGE_BUNDLE["단순 열성경련"] = _febrile_seizure_v2;
 KNOWLEDGE_BUNDLE["복잡 열성경련"] = _febrile_seizure_v2;
+
+/* 장애인 활동 지원 만 19세 절벽 — 소아→성인 전환 지원 감소 [INSIGHTS]
+   미토콘드리아 근병증 등 중증장애 환자, 주치의 소견서 역할.
+   출처: 한겨레 2026-12-17 (서미화 의원 보복부 자료 인용) */
+var _disability_support_19_v2 = {
+  kind: "topic",
+  keywords: ["장애인 활동 지원","19세 절벽","활동지원 감소","미토콘드리아 근병증","중증장애","전환기 돌봄","disability activity support"],
+  primarySources: [],
+  sections: {
+    "notes": {
+      content: "만 19세 성인 기준 전환 시 한부모·조부모 가산점 소멸 → 의학적 상태 변화 없어도 지원 감소.\n\n**수치** (서미화 의원 보복부 자료 2026): 691명 재심사 → 340명 감소·중단 (약 49%); 330h↑ 중 14/16명 감소.\n사례: 미토콘드리아 근병증·인공호흡기 → 330h/월 → 210h/월.\n\n**의사 역할**: 주치의 소견서(기능 저하·돌봄 필요도 명시)를 국민연금공단 종합 조사 시 제출하도록 안내. 표준 서식 미정비 상태 (2026). 복지부 TF 개선 검토 중.",
+      sources: ["[INSIGHTS — by 한겨레/송상호 2026]","[INSIGHTS — by 미르]"]
+    }
+  },
+  uiHooks: null
+};
+KNOWLEDGE_BUNDLE["장애인 활동 지원"] = _disability_support_19_v2;
+KNOWLEDGE_BUNDLE["19세 절벽"] = _disability_support_19_v2;
+KNOWLEDGE_BUNDLE["활동지원 감소"] = _disability_support_19_v2;

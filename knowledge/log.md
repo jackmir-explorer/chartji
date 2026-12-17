@@ -3,6 +3,7 @@
 새 내용이 추가될 때마다 Claude Code가 여기에 한 줄 기록한다.
 형식: YYYY-MM-DD | 파일명 | 내용 요약
 
+2026-12-17 | guidelines/disability-support-age19-cliff.md (신규) + bundle | **장애인 활동 지원 19세 절벽** [INSIGHTS] (미르 ingest, 한겨레 2026-12-17). 만 19세 전환 시 가산점 소멸→지원 감소. 691명 중 340명 감소·중단(49%), 330h↑ 중 14/16 감소. 사례: 미토콘드리아 근병증 330h→210h. 의사 역할: 주치의 소견서 종합조사 제출 안내. 복지부 TF 개선 중. [INSIGHTS — by 한겨레/송상호 2026 + 미르]
 2026-12-16 | by-disease/alcohol-use-disorder.md (보강) + bundle + prompts | **KDCA 고위험 음주 기준 추가** [REGULATORY] (미르 ingest). 질병관리청 기준: 남 7잔↑(맥주 5캔) 주2회↑, 여 5잔↑(맥주 3캔) 주2회↑ / 최근 1년. exam 섹션 음주량 정의에 추가. calcCategories에 alcohol-use-disorder 신규 등록.
 2026-12-16 | by-disease/febrile-seizure.md (신규) + bundle + prompts | **열성경련 단순/복잡 분류** [CLINICAL] (미르 ingest, 임상 교육). AAP 2011 기준: 단순 FS=<15분·GTC·1회/질병, complex=≥15분 or focal or 24h 재발. Audit: "며칠 후 발생"은 AAP complex 기준 아님→CNS 감염 의심 적신호로 프레이밍 수정. LP 적응증·재발률(30-35%)·간질 위험(단순~1-2%) 보강. PMID:21245104.
 2026-12-01 | by-drug/antiviral-flu-immunocompromised.md (신규) + bundle + prompts | **항바이러스제 면역저하 환자 프로토콜** [CLINICAL] (미르 ingest). oseltamivir·peramivir 선택·용량·신기능 감량. Audit 2026-12-01: (1) CrCl cutoff 31 확정(FDA label); (2) 면역저하 연장 IDSA 2018 + AST ID-COP 2019(PMID:30817023) 명시; (3) peramivir 2일/4일 일본 PMDA 명확, 한국 허가 덜 명확 주석; (4) 일반 성인 감량표(100mg/50mg) 한국 라벨 미확인 ⚠. T-DXd 병용 무상호작용 확인(CYP3A4 비관여). [INSIGHTS — by 미르] 주석: 탈수→AKI→용량조정 실제 임상 위험 포인트.
