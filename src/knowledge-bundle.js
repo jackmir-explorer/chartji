@@ -10077,3 +10077,30 @@ var _disability_support_19_v2 = {
 KNOWLEDGE_BUNDLE["장애인 활동 지원"] = _disability_support_19_v2;
 KNOWLEDGE_BUNDLE["19세 절벽"] = _disability_support_19_v2;
 KNOWLEDGE_BUNDLE["활동지원 감소"] = _disability_support_19_v2;
+
+/* 재택의료 / 방문진료 운영 모델 (한국) — 환자 수요 연결 채널·수가·수익성
+   출처: 메디칼타임즈 2023-06-15 이상범 원장 인터뷰 [INSIGHTS]
+   핵심: 치매안심센터·동사무소·재가복지센터가 주요 환자 연결 채널 */
+var _home_visit_care_v2 = {
+  kind: "topic",
+  keywords: ["재택의료","방문진료","왕진","재택의료센터","home visit","방문 수가","왕진 수가"],
+  primarySources: [],
+  sections: {
+    "referral_channels": {
+      content: "**환자 연결 채널 (복지 → 의원):**\n- 치매안심센터: 치매 환자 센터 거부 반응 → 방문진료 수요 전환\n- 동사무소: 노인 직접 방문 사업에서 발굴\n- 재가복지센터: 돌봄 대상자 중 의료 니즈 연결\n- 직접 문의: 인식 형성 후 보호자 직접 연락\n\n**선결 조건**: 사회복지시설 관계 형성 + 지역 회의 참석·홍보.",
+      sources: ["[INSIGHTS — by 메디칼타임즈/김승직 2023]"]
+    },
+    "fee": {
+      content: "**수가 (2023 시범사업 기준):**\n- 기본: ~12만원/건 (시범사업 이전 7만원)\n- 동반인력 가산 (간호사·PT·OT): ~16만원/건\n\n**횟수 한도**: 일반 주 15회 / 장기요양 재택의료센터 시범사업 100건/월\n**월 수익 상한**: ~1,600–2,000만원\n\n**수익성 임계점**: 1회 출장 최소 6명 (서울 동선 최적화 시 8–9명 가능).",
+      sources: ["[INSIGHTS — by 메디칼타임즈/김승직 2023]"]
+    },
+    "notes": {
+      content: "**환자 본인부담**: 30% (~5만원/회) → 보호자 포기 多, 개선 필요.\n\n**의원 차별점**: 초기 비용 낮음(입지 불필요), 타 의원 환자 경쟁 불필요.\n\n**진입 장벽**: 횟수 제한, 높은 본인부담, 지방 이동 비용 과다.\n\n**역할 확장**: 사회적 환경(학대·분리보호 등)까지 개입 가능 — 의료+복지 통합 모델.",
+      sources: ["[INSIGHTS — by 메디칼타임즈/김승직 2023]"]
+    }
+  },
+  uiHooks: null
+};
+KNOWLEDGE_BUNDLE["재택의료"] = _home_visit_care_v2;
+KNOWLEDGE_BUNDLE["방문진료"] = _home_visit_care_v2;
+KNOWLEDGE_BUNDLE["왕진"] = _home_visit_care_v2;

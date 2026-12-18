@@ -3,6 +3,7 @@
 새 내용이 추가될 때마다 Claude Code가 여기에 한 줄 기록한다.
 형식: YYYY-MM-DD | 파일명 | 내용 요약
 
+2026-12-18 | guidelines/home-visit-care-model.md (신규) + bundle | **재택의료/방문진료 운영 모델** [INSIGHTS] (미르 ingest, 메디칼타임즈 2023-06-15 이상범 원장 인터뷰). 환자 연결 채널: 치매안심센터(거부반응→방문수요)·동사무소·재가복지센터·직접 문의. 선결조건: 복지시설 관계 형성+지역 회의 홍보. 수가: ~12만원/건(시범사업), 동반인력 가산 ~16만원. 월 100건(시범사업). 수익성 임계: 1회 출장 ≥6명 (서울 8-9명 가능). 본인부담 30%(~5만원/회). 개원 차별점: 초기비용 낮음·입지 불필요. [INSIGHTS — by 메디칼타임즈/김승직 2023]
 2026-12-17 | guidelines/disability-support-age19-cliff.md (신규) + bundle | **장애인 활동 지원 19세 절벽** [INSIGHTS] (미르 ingest, 한겨레 2026-12-17). 만 19세 전환 시 가산점 소멸→지원 감소. 691명 중 340명 감소·중단(49%), 330h↑ 중 14/16 감소. 사례: 미토콘드리아 근병증 330h→210h. 의사 역할: 주치의 소견서 종합조사 제출 안내. 복지부 TF 개선 중. [INSIGHTS — by 한겨레/송상호 2026 + 미르]
 2026-12-16 | by-disease/alcohol-use-disorder.md (보강) + bundle + prompts | **KDCA 고위험 음주 기준 추가** [REGULATORY] (미르 ingest). 질병관리청 기준: 남 7잔↑(맥주 5캔) 주2회↑, 여 5잔↑(맥주 3캔) 주2회↑ / 최근 1년. exam 섹션 음주량 정의에 추가. calcCategories에 alcohol-use-disorder 신규 등록.
 2026-12-16 | by-disease/febrile-seizure.md (신규) + bundle + prompts | **열성경련 단순/복잡 분류** [CLINICAL] (미르 ingest, 임상 교육). AAP 2011 기준: 단순 FS=<15분·GTC·1회/질병, complex=≥15분 or focal or 24h 재발. Audit: "며칠 후 발생"은 AAP complex 기준 아님→CNS 감염 의심 적신호로 프레이밍 수정. LP 적응증·재발률(30-35%)·간질 위험(단순~1-2%) 보강. PMID:21245104.
